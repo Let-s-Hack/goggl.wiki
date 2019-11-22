@@ -2,6 +2,9 @@
 ## 概要
 開発に関する情報はここにまとめましょう
 
+## 設計資料
+https://docs.google.com/spreadsheets/d/1jSgFUpWoK-tHB8BgXftUSPb55k53zpv_K-3PbELYr5o/edit?usp=sharing
+
 ## スタイルガイド
 [Airbnb JavaScript スタイルガイド() { | javascript-style-guide](https://mitsuruog.github.io/javascript-style-guide/)
 
