@@ -5,6 +5,14 @@
 ## 設計資料
 https://docs.google.com/spreadsheets/d/1jSgFUpWoK-tHB8BgXftUSPb55k53zpv_K-3PbELYr5o/edit?usp=sharing
 
+## コンポーネント分割
+
+### Sketch Cloud
+[Sketch Cloud - goggl](https://sketch.cloud/s/kGZqP)
+
+### Figma (要素の大きさを測る用)
+https://www.figma.com/file/uktXYvRUn0TbMTTZBqRdRS/goggl?node-id=0%3A1
+
 ## JSスタイルガイド
 [Airbnb JavaScript スタイルガイド() { | javascript-style-guide](https://mitsuruog.github.io/javascript-style-guide/)
 
