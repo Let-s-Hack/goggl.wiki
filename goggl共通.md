@@ -10,7 +10,7 @@ https://docs.google.com/spreadsheets/d/1jSgFUpWoK-tHB8BgXftUSPb55k53zpv_K-3PbELY
 ### Sketch Cloud
 [Sketch Cloud - goggl](https://sketch.cloud/s/kGZqP)
 
-### Figma (要素の大きさを測る用)
+### Figma (Sketch持っていない人が要素の大きさを測る用)
 https://www.figma.com/file/uktXYvRUn0TbMTTZBqRdRS/goggl?node-id=0%3A1
 
 ## JSスタイルガイド
