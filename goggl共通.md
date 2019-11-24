@@ -5,8 +5,11 @@
 ## 設計資料
 https://docs.google.com/spreadsheets/d/1jSgFUpWoK-tHB8BgXftUSPb55k53zpv_K-3PbELYr5o/edit?usp=sharing
 
-## スタイルガイド
+## JSスタイルガイド
 [Airbnb JavaScript スタイルガイド() { | javascript-style-guide](https://mitsuruog.github.io/javascript-style-guide/)
+
+## CSS設定手法
+[Vueコンポーネントに合わせたCSSの命名規則を考えた - Qiita](https://qiita.com/nakajmg/items/683395c20a3afbdb2d99)
 
 ## 専門用語とその意味
 
