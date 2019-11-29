@@ -12,6 +12,9 @@ background: #EFEFEF; // OK
 background: #333; // OK
 ```
 
+### フォントサイズ
+基本的にremで指定する
+
 ### zIndex
 変数にしてすべてまとめる。
 
