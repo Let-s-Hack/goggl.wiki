@@ -15,6 +15,25 @@ background: #333;
 ### フォントサイズ
 基本的にremで指定する
 
+### インデント
+style内はインデントなしで始める
+
+```
+<style lang="scss" scoped>
+// OK
+.HogeButton {
+  ...
+}
+</style>
+
+<style lang="scss" scoped>
+// NG
+  .HogeButton {
+    ...
+  }
+</style>
+```
+
 ### zIndex
 変数にしてすべてまとめる。
 
