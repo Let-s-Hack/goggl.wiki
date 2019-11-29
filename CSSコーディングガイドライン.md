@@ -8,8 +8,11 @@
 英字は大文字で記述する。
 
 ```scss
-background: #EFEFEF; // OK
-background: #333; // OK
+// OK
+background: #EFEFEF;
+
+// OK
+background: #333;
 ```
 
 ### フォントサイズ
