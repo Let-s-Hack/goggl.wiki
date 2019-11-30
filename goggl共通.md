@@ -19,6 +19,10 @@ https://www.figma.com/file/uktXYvRUn0TbMTTZBqRdRS/goggl?node-id=0%3A1
 ## CSS設定手法
 [Vueコンポーネントに合わせたCSSの命名規則を考えた - Qiita](https://qiita.com/nakajmg/items/683395c20a3afbdb2d99)
 
+## 画像について
+svgはsvgoというツールで圧縮する。
+https://github.com/svg/svgo
+
 ## 専門用語とその意味
 
 ### ディレクトリ名
