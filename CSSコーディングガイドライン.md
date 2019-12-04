@@ -18,7 +18,7 @@ background: #333;
 ### インデント
 style内はインデントなしで始める
 
-```
+```vue
 <style lang="scss" scoped>
 // OK
 .HogeButton {
